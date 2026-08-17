@@ -5094,7 +5094,7 @@ __metadata:
     monosize-bundler-webpack: "npm:0.4.0"
     monosize-storage-git: "npm:0.3.4"
     nano-staged: "npm:0.9.0"
-    nx: "npm:22.6.5"
+    nx: "npm:22.7.7"
     oxc-parser: "npm:^0.125.0"
     playwright: "npm:^1.55.1"
     prettier: "npm:3.6.2"
